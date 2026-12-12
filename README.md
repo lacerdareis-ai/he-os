@@ -2,6 +2,27 @@
 
 HE-OS is a business operating system that runs on your Mac with Claude. It plans, writes, checks and publishes your content and keeps track of your sales.
 
+## How it works
+
+One master agent, **HE-OS Core**, takes a goal and runs it through five steps: **Goal → Plan → Execute → Review → Improve**. It hands the work to 12 specialist agents:
+
+| # | Agent | What it does |
+|---|---|---|
+| 01 | Architect | Plans the week and breaks goals into tasks |
+| 02 | Builder | Writes, fixes and tests automations |
+| 03 | Researcher | Watches competitors, reviews and trends |
+| 04 | Media Buyer | Plans boosts and ads, tracks return on spend |
+| 05 | Creator | Makes posts, carousels, stories, reels and scripts |
+| 06 | Operator | Runs the daily schedule, briefs and dashboard |
+| 07 | Marketer | Publishes and distributes across your channels |
+| 08 | Sales | Runs outreach, follow-ups and reorder emails |
+| 09 | Memory | Remembers what was done and what worked |
+| 10 | Critic | Checks everything for quality and compliance |
+| 11 | Evolver | Reviews each week's results and improves the system |
+| 12 | Guardian | Watches system health, tokens and approvals |
+
+Give it a goal with one command, for example `/heos get 20 orders this week`. Anything that publishes, spends money or contacts a customer waits for your approval.
+
 **Private release.** The download is encrypted. You need a personal install key to install it. If you don't have one, you can't install HE-OS.
 
 ## Install (Mac)
